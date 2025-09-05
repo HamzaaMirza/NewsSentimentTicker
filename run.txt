@@ -1,0 +1,7 @@
+Backend: In one terminal, navigate to sentiment-globe-backend and run your Python server: python app.py.
+
+Trigger a Fetch: In a second terminal, trigger a data fetch so data.json is created: curl.exe -X POST -H "Content-Type: application/json" -d '{"timespan": "6h"}' http://127.0.0.1:5000/api/fetch-data (or the PowerShell equivalent).
+
+Frontend: In a third terminal (or the second one after the fetch is done), navigate to sentiment-globe-frontend and run the local server: python -m http.server.
+
+View: Open your browser to http://localhost:8000.

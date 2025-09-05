@@ -1,0 +1,47 @@
+/* Using CSS Variables for our color theme */
+:root {
+    --color-background: #121212;
+    --color-text: #EAEAEA;
+    --color-positive: #39FF14; /* Neon Green */
+    --color-negative: #FF3131; /* Neon Red */
+    --color-neutral: #808080;  /* Grey */
+    --font-main: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-main);
+    margin: 0;
+    
+    /* Use Grid to center the main container */
+    display: grid;
+    place-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+/* This is the container for our scrolling headlines */
+#ticker-container {
+    width: 80vw;
+    height: 40vh;
+    position: relative; /* Needed for positioning headlines inside */
+    overflow: hidden; /* This is key: hides headlines outside the box */
+    border: 1px solid #333; /* A faint border to see the container */
+}
+
+.headline {
+    position: absolute; /* Allows us to animate position */
+    white-space: nowrap; /* Prevents text from wrapping */
+    font-size: 1.5rem;
+    font-weight: 300;
+}
